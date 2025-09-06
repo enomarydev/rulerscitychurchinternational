@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Devotional App</string>
+    <string name="title_activity_main">Devotional App</string>
+    <string name="package_name">com.devotionalapp.app</string>
+    <string name="custom_url_scheme">com.devotionalapp.app</string>
+</resources>

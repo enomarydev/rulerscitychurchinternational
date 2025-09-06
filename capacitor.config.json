@@ -1,0 +1,21 @@
+{
+  "appId": "io.ionic.devotionalapp",
+  "appName": "Devotional App",
+  "bundledWebRuntime": false,
+  "npmClient": "npm",
+  "webDir": "build",
+  "cordova": {},
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#667eea",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "dark"
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

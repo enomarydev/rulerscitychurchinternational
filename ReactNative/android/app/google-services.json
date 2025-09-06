@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "122754021792",
+    "project_id": "rulercitychurchinter",
+    "storage_bucket": "rulercitychurchinter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122754021792:android:a6b550e5f4a60428e54cc5",
+        "android_client_info": {
+          "package_name": "com.devotionalapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "122754021792-example.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.devotionalapp",
+            "certificate_hash": "SHA1_CERTIFICATE_HASH_HERE"
+          }
+        },
+        {
+          "client_id": "122754021792-example.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdz04yRKONVwK0ro-K_3SJRYGgTtOVdvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "122754021792-example.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
